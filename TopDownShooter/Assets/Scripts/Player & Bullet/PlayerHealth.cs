@@ -28,12 +28,12 @@ public class PlayerHealth : MonoBehaviour
         iFrames -= Time.deltaTime;
     }
     //gets called by enemy hitbox/enemy bullet object
-    public void TakeDamage(int amountOfDammage)
+    public void TakeDamage(int amountOfDamage)
     {
         //dammages player if they do not have Iframes
         if (iFrames <= 0)
         {
-            currentLives -= amountOfDammage;
+            currentLives -= amountOfDamage;
             iFrames = iFrameTimeGrantedWhenHit;
             if (currentLives <= 0)
                 GameOver();
